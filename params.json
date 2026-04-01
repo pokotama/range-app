@@ -1,0 +1,9 @@
+{
+    "buy_pos": 0.25,
+    "sell_pos": 0.75,
+    "buy_rsi": 35,
+    "sell_rsi": 65,
+    "range_width": 0.08,
+    "slope": 0.15,
+    "vol": 0.012
+}
